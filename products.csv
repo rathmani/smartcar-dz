@@ -1,0 +1,13 @@
+id,nom,prix_DA,rayon,niveau
+11,Lait Candia 1L,120,1,1
+12,Yaourt Soummam,60,1,2
+13,Hamoud Boualem Selecto,100,1,3
+21,Eau Ifri 1.5L,40,2,1
+22,Eau Safia 1.5L,40,2,2
+23,Jus Rouiba,90,2,3
+31,Huile Elio 1L,250,3,1
+32,Sucre Cevital 1kg,130,3,2
+33,Couscous 1kg,110,3,3
+41,Pain,80,4,1
+42,Pates Spaghetti,90,4,2
+43,Tomate concentree,70,4,3
