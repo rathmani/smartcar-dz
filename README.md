@@ -1,4 +1,4 @@
-# SmartCart DZ
+# SmartCar DZ
 
 Simulation d'un caddie de supermarché intelligent (RFID virtuel, détection d'obstacles, panier en DA) sous ROS 2 Jazzy et Gazebo Sim (Harmonic), dans un magasin avec produits algériens.
 
